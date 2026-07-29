@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trò Chơi Kéo Búa Bao</title>
+</head>
+
+<body>
+    <h2>Kéo Búa Bao</h2>
+    <button onclick="play('Kéo')">Kéo ✌️</button>
+    <button onclick="play('Búa')">Búa 👊</button>
+    <button onclick="play('Bao')">Bao 🤚</button>
+    <p id="result"></p>
+
+    <script>
+        function play(user) {
+            let game = ['Kéo ✌️', 'Búa 👊', 'Bao 🤚'];
+            let ranInt = Math.floor(Math.random() * 3);
+            let computer = game[ranInt];
+            let result = "";
+
+            if (user === computer) {
+                result = "Hòa!";
+            }
+            else if (
+                (user === "Búa" && computer === "Kéo") ||
+                (user === "Kéo" && computer === "Bao") ||
+                (user === "Bao" && computer === "Búa")
+            ) {
+                result = "Bạn thắng!";
+            } else {
+                result = "Bạn thua!";
+            }
+
+            document.getElementById("result").innerHTML =
+                "<b>Bạn:</b> " + user + " | <b>Máy:</b> " + computer + " => <b>Kết quả:</b> " + result;
+        }
+    </script>
+</body>
+
+</html>

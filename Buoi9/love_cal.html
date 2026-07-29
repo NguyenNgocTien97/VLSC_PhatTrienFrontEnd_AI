@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xem Bói Tình Yêu</title>
+</head>
+
+<body>
+    <h2>Xem Boi Tinh Yeu</h2>
+    <label for="YourName">Name</label>
+    <input type="text" id="YourName">
+    <br>
+    <label for="CrushName">Crush Name</label>
+    <input type="text" id="CrushName">
+    <br>
+    <button onclick="CalculateLove()">Calculate Love</button>
+    <p id="result"></p>
+
+    <script>
+        function CalculateLove() {
+            let YourName = document.getElementById("YourName").value;
+            let CrushName = document.getElementById("CrushName").value;
+            let Score = Math.floor(Math.random() * 100) + 1;
+            if (Score >= 50) {
+                document.getElementById("result").innerHTML
+                    = YourName + " ❤️ " + CrushName + " Love score: " + Score + ". Hai em hợp nhau lắm.";
+            }
+            else {
+                document.getElementById("result").innerHTML
+                    = YourName + " ❤️ " + CrushName + " Love score: " + Score + ". Hai khứa không hợp nhau.";
+            }
+        }
+    </script>
+</body>
+
+</html>

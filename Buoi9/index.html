@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Basics</title>
+    <style>
+        /*  code css viết ở đây */
+    </style>
+</head>
+
+<body>
+    <h2>Chương trình bật / tắt bóng đèn</h2>
+    <img src="./bulboff.gif" id="bulb" alt="light" width="120px">
+    <br>
+    <button onclick="toggleLight()">On / Off</button>
+
+    <script>
+        // code javascript viết ở đây
+        function toggleLight() {
+            let bulb = document.getElementById("bulb");
+            if (bulb.src.includes("bulboff.gif")) {
+                bulb.src = "bulbon.gif";
+            }
+            else {
+                bulb.src = "bulboff.gif";
+            }
+        }
+    </script>
+</body>
+
+</html>
