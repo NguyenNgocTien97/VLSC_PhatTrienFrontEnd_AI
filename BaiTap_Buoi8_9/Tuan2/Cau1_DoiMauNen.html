@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đổi Màu Nền</title>
+</head>
+
+<body>
+    <h2>Đổi Màu Nền</h2>
+    <button onclick="changeColor()">Đổi Màu Nền</button>
+    <script>
+        function changeColor() {
+            document.body.style.backgroundColor = "#" + Math.floor(Math.random() * 16777215).toString(16);
+        }
+    </script>
+</body>
+
+</html>

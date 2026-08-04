@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đếm Ký Tự</title>
+</head>
+
+<body>
+    <h2>Đếm Số Ký Tự</h2>
+    <textarea id="text" rows="5" cols="50"></textarea>
+    <button onclick="countCharacters()">Đếm</button>
+    <p id="result"></p>
+    <script>
+        function countCharacters() {
+            let text = document.getElementById("text").value;
+            document.getElementById("result").innerHTML = "Số ký tự: " + text.length;
+        }
+    </script>
+</body>
+
+</html>

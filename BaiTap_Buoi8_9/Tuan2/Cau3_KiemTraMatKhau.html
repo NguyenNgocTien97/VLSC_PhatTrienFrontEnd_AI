@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm Tra Mật Khẩu</title>
+</head>
+
+<body>
+    <h2>Kiểm Tra Mật Khẩu</h2>
+    <label for="password">Mật khẩu:</label>
+    <input type="password" id="password">
+    <button onclick="checkPassword()">Kiểm tra</button>
+    <p id="result"></p>
+    <script>
+        function checkPassword() {
+            let password = document.getElementById("password").value;
+            if (password.length < 6) {
+                document.getElementById("result").innerHTML = "Mật khẩu quá ngắn";
+            }
+            else {
+                document.getElementById("result").innerHTML = "Mật khẩu hợp lệ";
+            }
+        }
+    </script>
+</body>
+
+</html>
